@@ -1,0 +1,31 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://utopiagalaxy.com"),
+  title: { default: "Utopia*", template: "%s · Utopia*" },
+  description: "A galaxy of perfect worlds, every one of them with fine print. *Terms and conditions apply.",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body>
+        <header className="site-header">
+          <Link href="/" className="wordmark" aria-label="Utopia* home">
+            Utopia<span className="asterisk">*</span>
+          </Link>
+          <nav className="site-nav" aria-label="Site">
+            <Link href="/map">Map</Link>
+            <Link href="/wiki">Wiki</Link>
+          </nav>
+        </header>
+        {children}
+        <footer className="site-footer">
+          <p>* Terms and conditions apply. A work in progress: nothing has aired yet.</p>
+        </footer>
+      </body>
+    </html>
+  );
+}
