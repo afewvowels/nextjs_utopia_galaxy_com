@@ -5,7 +5,7 @@ status: setting
 order: 10
 summary: The original galaxy of humankind, old beyond memory, with its map turned inside out.
 aliases: [galaxy, Milky Way]
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ## An inverted map
@@ -28,14 +28,16 @@ This is where humans first arose. That's why so many beings revere humans as pro
 
 ## Age
 
-The galaxy is very old. The stable Rim has lasted long enough for worlds to drift out of contact for centuries and be drawn back in, over and over.
+The galaxy is very old, and its history is counted in millions of years. The stable Rim has lasted long enough for worlds to drift out of contact for centuries, be drawn back in, and do it again, thousands of times over.
 
 {{draft}} Layers of ruins from forgotten eras lie everywhere. The AIs remember human history better than humans do, and where humanity began is half-forgotten.
 
 ## The sky
 
-{{draft}} The sky tells you where you are. On core worlds, the blazing center of the galaxy fills half the night. On rim worlds, half the sky is almost empty: you're looking out into the dark between galaxies.
+{{draft}} The sky tells you where you are. On core worlds, the blazing center of the galaxy fills half the night.
+
+On rim worlds the near sky is crowded instead. A busy rim system is packed with [[Habitats|habitats]] and worlds: lanterns, bloomworlds, rings and moons hang overhead, close enough to see their lights, layered one behind another. Beyond them, half the sky is almost empty: you're looking out into the dark between galaxies. Crowded rim skies are a signature shot.
 
 ## Beyond the galaxy
 
-{{draft}} Whether other galaxies are settled is unknown, or at least unsaid. Every large galaxy has a black hole at its heart, so the same inverted pattern may hold everywhere. The intergalactic void is a second frontier, behind the Rim's dark half-sky. [[Scoopships]] already work its nearer edges.
+{{draft}} Whether other galaxies are settled is unknown, or at least unsaid. Every large galaxy has a black hole at its heart, so the same inverted pattern may hold everywhere. The intergalactic void is a second frontier, behind the Rim's dark half-sky. [[Scoopships]] already ply the intergalactic void, hauling matter from distant nebulae back to the Rim to feed its stars and the AIs' vast appetite for matter and energy.

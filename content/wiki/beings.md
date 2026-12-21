@@ -5,7 +5,7 @@ status: setting
 order: 41
 summary: Humans, robots, and the many beings designed over the ages.
 aliases: [aliens, robots, engineered beings, humans, designed species]
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ## Humans
@@ -18,11 +18,13 @@ Robots of every shape, humanoid and otherwise, live across the galaxy, the Core 
 
 ## Designed beings
 
-The galaxy is old, and over the ages beings have been designed for every kind of reason:
+The galaxy's aliens weren't met; they were made. Over the ages, beings have been designed for every kind of reason:
 
 - **Petty:** someone's idea of beauty; boredom.
 - **Utilitarian:** shaping the inhabitant to fit the habitat.
 - **"Noble":** re-creating humans after the originals died out, millions of years ago.
+
+Some designed beings stay close to the human template. Others are aliens in the traditional sense, as strange as anything the old stories imagined, and nobody alive remembers who made them or why.
 
 {{draft}} Today's humans may themselves be a restoration.
 
@@ -30,7 +32,7 @@ The galaxy is old, and over the ages beings have been designed for every kind of
 
 ## Cyborgs
 
-{{draft}} Mods are culture and class. Navigators may be augmented to sense [[The Tides|the tides]].
+{{draft}} Mods are culture and class. For example, stellar Navigators may be augmented to sense [[The Tides|the tides]].
 
 ## The AIs
 

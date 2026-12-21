@@ -4,16 +4,16 @@ category: Start here
 status: setting
 order: 0
 summary: A galaxy of perfect worlds, every one of them with fine print.
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 Welcome to the wiki for **Utopia\***, a shared universe for AI-made shows. Every show set in this galaxy feeds this wiki, and every writer reads from it.
 
 ## The galaxy in one breath
 
-This is the **original galaxy**, where humans first arose, and it is very, very old. Its outer edge, [[the Rim]], is stable, crowded and run by vast, patient [[The AIs|AIs]] that offer every being a perfect life, on their [[Terms|terms]]. Its middle, [[the Core]], is wild: near the supermassive black hole, [[The Tides|the tides]] make warp travel unreliable, the AIs' reach fades, and people still live, scrap, cheat and die the old-fashioned way.
+This is the **original galaxy**, where humans first arose, and it is very, very old. Its outer edge, [[the Rim]], is stable, crowded and run by vast, patient [[The AIs|AIs]] that offer every being a perfect life, on the AIs' [[Terms|terms]]. Its middle, [[the Core]], is wild: near the supermassive black hole, [[The Tides|the tides]] make warp travel unreliable, the AIs' reach fades, and people, robots and rogue AIs still live, scrap, cheat and die the old-fashioned way.
 
-Most people stay rimward. Some go coreward, and a few get paid to bring them back.
+Most stay rimward. Some go coreward, and a few get paid to bring them back.
 
 ## Start reading
 

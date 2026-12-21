@@ -13,10 +13,10 @@ export default function Home() {
           <p className="hero-tagline">*Terms and conditions apply.</p>
           <p className="hero-lede">
             The galaxy is ancient, and its outer edge is paradise: crowded, calm, and run by vast, patient minds that
-            offer every being a perfect life, on their terms. Its middle is wild. Near the black hole, the tides break
-            warp travel, the minds lose their reach, and people still live, scrap, cheat and die the old way.
+            offer every being a perfect life, on the AIs' terms. Its middle is wild. Near the black hole, the tides break
+            warp travel, the minds lose their reach, and people, robots and rogue AIs still live, scrap, cheat and die the old way.
           </p>
-          <p className="hero-lede">Most people stay rimward. Some go coreward. A few get paid to bring them back.</p>
+          <p className="hero-lede">Most stay rimward. Some go coreward. A few get paid to bring them back.</p>
           <p className="hero-links">
             <Link href="/wiki" className="button">
               Read the wiki

@@ -416,3 +416,8 @@ a:hover { text-decoration-thickness: 2px; }
 .gmap-muted { color: var(--ink-soft); }
 .gmap-legend .gmap-muted { color: #a29c8f; }
 .gmap-help { font-family: var(--type); font-size: 0.75rem; color: var(--ink-soft); margin: 0.6rem 0 0; }
+
+/* About */
+.about-page { max-width: 46rem; margin: 0 auto; padding: clamp(1.5rem, 5vw, 4rem) clamp(1rem, 4vw, 2.5rem); }
+.about-page h1 { margin: 0.2rem 0 1.4rem; }
+.site-footer a { color: inherit; margin-left: 0.4rem; }

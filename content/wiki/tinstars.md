@@ -5,7 +5,7 @@ status: setting
 order: 32
 summary: The AIs' indestructible guardians, each one unique, named only by humans.
 aliases: [tinstar, peacemaker, peacemakers, saguaro, saguaros, mesa, dust devil, iron horse, AI tanks]
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ## What they are
@@ -18,7 +18,7 @@ Each is purpose-built and unique: there are no models, no numbers, no ever-bigge
 
 ## Names
 
-The AIs designate each one by something like a UUID. Only humans name them, and they use the slang of the frontier:
+The AIs designate each one by something like a UUID, the handle on a complete record of what it is and everything it has done. Only humans name them, and they use the slang of the frontier:
 
 | Name | Usually means |
 |---|---|

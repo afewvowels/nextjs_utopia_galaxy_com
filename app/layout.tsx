@@ -19,11 +19,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <nav className="site-nav" aria-label="Site">
             <Link href="/map">Map</Link>
             <Link href="/wiki">Wiki</Link>
+            <Link href="/about">About</Link>
           </nav>
         </header>
         {children}
         <footer className="site-footer">
-          <p>* Terms and conditions apply. A work in progress: nothing has aired yet.</p>
+          <p>
+            * Terms and conditions apply. A work in progress: nothing has aired yet. <Link href="/about">About this project</Link>
+            <a href="https://keithbsmith.com">Made by Keith</a>
+          </p>
         </footer>
       </body>
     </html>

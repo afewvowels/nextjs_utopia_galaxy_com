@@ -5,7 +5,7 @@ status: draft
 order: 60
 summary: The shows set in Utopia*, aired and planned.
 aliases: [shows, the bounty show, series]
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 Nothing has aired yet. Every show here is {{draft}}.
@@ -27,3 +27,4 @@ Nothing has aired yet. Every show here is {{draft}}.
 | **A tinstar's story** | A guardian that has watched over a town for generations (see [[Tinstars]]). |
 | **Researchers and the cult** | Those who would tame the tides, and those who worship them (see [[Sects]]). |
 | **An antiques show** | A Rim reality show where an object's only value is its history. |
+| **[[All My Family]]** | A Rim sitcom about one person and the household they built: spouse, kids, in-laws and a cranky grandpa, every one of them their own robot. The owner watches the show along with us, and keeps reaching in: pausing a scene, tweaking a line or a personality, and letting it roll again. Meanwhile one of the robots is always parked in front of its own little TV box, doing exactly the same thing to a family of its own. |
