@@ -5,10 +5,24 @@ status: setting
 order: 50
 summary: How people talk, on the Rim, in the Core, and in the AIs' polite voice.
 aliases: [slang, lexicon, glossary]
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 Who says it: **Rim**, **Core**, **Both**, or **AI-speak** (the AIs' polite or official terms). Terms marked {{draft}} are under consideration.
+
+## Rim and Core, in people's own words
+
+"Rim" and "Core" are this wiki's reference terms. Out in the galaxy, hardly anyone says them: every world has its own dialect, and each pairing carries its own outlook.
+
+| Edge / middle | Feel | Who might say it |
+|---|---|---|
+| **the Shore / the Deep** (with **the Shallows** between) | The sea; the tides | Spacers, gate towns, tide-watchers. *Shoreward, deepward, "she went deep."* |
+| **the Hem / the Heart** | Woven, soft | {{draft}} |
+| **the Garden / the Wilds** | The utopia and what lies past it | {{draft}} Proud rim folk |
+| **the Settled / the Badlands** | Old western | {{draft}} Frontier towns |
+| **the Shelf / the Maelstrom** | A rougher sea | {{draft}} |
+
+More dialects will turn up as shows visit new worlds.
 
 ## Plugged in vs. not
 

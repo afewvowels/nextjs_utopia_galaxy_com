@@ -4,9 +4,11 @@ category: The frontier
 status: setting
 order: 30
 summary: The wild middle of the galaxy, where the AIs' reach fades and people live the old way.
-aliases: [core, coreward, core worlds, frontier]
-updated: 2026-12-20
+aliases: [core, coreward, core worlds, frontier, the Deep, deepward, the Heart, the Wilds, the Badlands, the Maelstrom]
+updated: 2026-12-21
 ---
+
+"The Core" is this wiki's name for it. Out there it goes by the Deep, the Heart, the Wilds, the Badlands (see [[Lexicon]]).
 
 ## The frontier
 

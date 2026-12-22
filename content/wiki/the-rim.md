@@ -4,9 +4,11 @@ category: The galaxy
 status: setting
 order: 13
 summary: The stable outer edge of the galaxy, packed with existence and run by AIs.
-aliases: [rim, rimward, rim worlds, utopias]
-updated: 2026-12-20
+aliases: [rim, rimward, rim worlds, utopias, the Shore, shoreward, the Hem, the Garden, the Settled, the Shelf]
+updated: 2026-12-21
 ---
+
+"The Rim" is this wiki's name for it. Its own people call it many things: the Shore, the Hem, the Garden, the Settled (see [[Lexicon]]).
 
 ## A ring of utopias
 

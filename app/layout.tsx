@@ -27,6 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="site-footer">
           <p>
             * Terms and conditions apply. A work in progress: nothing has aired yet. <Link href="/about">About this project</Link>
+            {" · "}
             <a href="https://keithbsmith.com">Made by Keith</a>
           </p>
         </footer>
